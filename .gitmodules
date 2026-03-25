@@ -1,0 +1,3 @@
+[submodule "PiPlate"]
+	path = PiPlate
+	url = https://github.com/slowaak49/PiPlate.git

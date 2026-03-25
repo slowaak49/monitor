@@ -1,0 +1,20 @@
+.title Isolator Attenuation Circuit
+* VIN /Vi+ /Vi- SIN(0 170 60 0 0)
+VIN in 0 dc 0 ac 1 PULSE (0 100 1u 1u 1u 1 1)
+R3 out 0 0.05
+L1 2 3 0.8m
+L2 out 0 0.8m
+K1 L1 L2 0.99999
+R1 in 2 200K 
+R2 3 0 200k
+* R4 /Vi- Vo- 0
+
+.control
+ac dec 50 0.1 100K
+settype decibel out
+plot vdb(out) xlimit 0.1 1000 ylabel 'small signal gain'
+settype phase out
+plot ph(out) xlimit 0.1 1000 ylabel 'phase (in radians)
+.endc
+
+.end

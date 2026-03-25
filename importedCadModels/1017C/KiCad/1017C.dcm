@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP 1017C
+D 1000 Series Pulse Transformers
+K
+F https://www.murata.com/products/productdata/8816045522974/kmp-1000.pdf?1648429826000
+$ENDCMP
+#
+#End Doc Library
